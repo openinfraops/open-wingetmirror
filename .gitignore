@@ -8,3 +8,13 @@
 *.so
 *.dylib
 *.a
+*.zip
+*.tar
+*.gz
+*.bz2
+*.7z
+*.rar
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.Z
