@@ -18,3 +18,7 @@
 *.tar.bz2
 *.tar.xz
 *.tar.Z
+/build
+/data
+*.crt
+*.key
