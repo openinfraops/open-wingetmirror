@@ -1,0 +1,10 @@
+*.exe
+*.dll
+*.pdb
+*.obj
+*.lib
+*.obj
+*.o
+*.so
+*.dylib
+*.a
